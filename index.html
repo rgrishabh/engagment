@@ -61,10 +61,8 @@ const INVITE = {
     mapUrl:  "https://maps.app.goo.gl/RMWeJugCA47FkU5S7"
   },
 
-  contacts: [
-    { name: { en: "Ashwani", hi: "अश्वनी" }, phone: "+91 98898 83715" },
-    { name: { en: "Rishabh", hi: "ऋषभ" }, phone: "+91 70075 54304" }
-  ],
+  // To show a "Questions? Call us" section: { name: { en: "", hi: "" }, phone: "" }
+  contacts: [],
 
   // To add moments: { when: "", title: { en: "", hi: "" }, text: { en: "", hi: "" }, photo: "photos/1.jpg" }
   story: [],
@@ -401,7 +399,7 @@ footer .sig{font:400 2.6rem/1.4 var(--script);margin-top:2.2rem}
     <div class="wrap"><h2 class="rv" data-t="galleryTitle"></h2><p class="intro rv" data-t="galleryIntro"></p><ul class="grid" id="gallery"></ul></div>
   </section>
 
-  <section class="sand edge">
+  <section class="sand edge" id="contactSec">
     <div class="wrap contacts"><h2 class="rv" data-t="contactTitle"></h2><ul id="contacts"></ul></div>
   </section>
 </main>
@@ -631,7 +629,7 @@ function render() {
   document.querySelectorAll("[data-t]").forEach(e => e.textContent = t(e.dataset.t));
   document.querySelectorAll(".lang").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === lang));
   const n = names(), has = v => !!L(v).trim();
-  $("storySec").hidden = !C.story.length; $("gallerySec").hidden = !C.gallery.length;
+  $("storySec").hidden = !C.story.length; $("gallerySec").hidden = !C.gallery.length; $("contactSec").hidden = !C.contacts.length;
   $("families").hidden = !has(C.rishabh.parents) && !has(C.sakshi.parents);
   $("cover").setAttribute("aria-label", t("openLabel"));
   $("coverNames").textContent = $("sig").textContent = `${n.r} ${t("and")} ${n.s}`;
