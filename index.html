@@ -10,10 +10,10 @@
      If the site moves to another address, change it in og:url and og:image.
      The image must be a full https:// link. -->
 <title>Rishabh & Sakshi | Engagement, 20 January 2027</title>
-<meta name="description" content="Join us for the engagement of Rishabh & Sakshi on Wednesday, 20 January 2027 at 10:30 AM, Hotel Pleasant View, Raebareli.">
+<meta name="description" content="Join us for the engagement of Rishabh & Sakshi on Wednesday, 20 January 2027. Leaving our house in Shuklaganj at 9:00 AM, or come directly to Hotel Pleasant View, Raebareli by 10:30 AM.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rishabh & Sakshi are getting engaged">
-<meta property="og:description" content="Wednesday, 20 January 2027, 10:30 AM · Hotel Pleasant View, Raebareli. Tap to open your invitation.">
+<meta property="og:description" content="Wednesday, 20 January 2027. 9:00 AM from our house, Shuklaganj, or 10:30 AM at Hotel Pleasant View, Raebareli.">
 <meta property="og:url" content="https://invite.rgrishabh.in/">
 <meta property="og:image" content="https://invite.rgrishabh.in/og-image.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -52,7 +52,7 @@ const INVITE = {
   sealInitials: "R & S",
 
   date: "2027-01-20",                // YYYY-MM-DD
-  startTime: "10:30",                // 24-hour IST. The countdown ends at this time
+  startTime: "10:30",                // time at the venue, 24-hour IST. The countdown ends at this time
   endTime: "",                       // optional, used in the calendar file
 
   venue: {
@@ -85,8 +85,8 @@ const INVITE = {
     meetingPoint:  "",               // e.g. { en: "...", hi: "..." }
     arrivalTime:   "10:30",
     coordinator:   { name: "", phone: "" },
-    directNote:    { en: "Please come straight to Hotel Pleasant View, Raebareli. The map link is just below.",
-                     hi: "कृपया सीधे होटल प्लेज़ेंट व्यू, रायबरेली पहुँचें। मैप का लिंक ठीक नीचे है।" }
+    directNote:    { en: "Please come straight to Hotel Pleasant View, Raebareli by 10:30 AM. The map link is just below.",
+                     hi: "कृपया सुबह 10:30 बजे तक सीधे होटल प्लेज़ेंट व्यू, रायबरेली पहुँचें। मैप का लिंक ठीक नीचे है।" }
   },
 
   // To add photos: { src: "photos/1.jpg", alt: { en: "What it shows", hi: "..." } }
@@ -207,6 +207,7 @@ section,footer{position:relative;padding:clamp(72px,17vw,112px) var(--pad)}
 html:lang(hi) .hero h1{font-size:clamp(3.2rem,16vw,5rem);line-height:1.4} html:lang(hi) .hero h1 .amp{line-height:1.3}
 .hero .are{position:relative;font:400 1.4rem/1.4 var(--display);margin-top:.7rem}
 .hero .when{position:relative;margin-top:.7rem;font-size:1.125rem;line-height:1.5;color:#f3e3c8}
+.hero .direct{display:block;text-wrap:balance;margin-top:.45rem}.hero .direct b{font-weight:400;color:var(--gold-light);white-space:nowrap}
 .count{position:relative;display:flex;justify-content:center;margin-top:1.1rem}
 .count div{flex:0 1 76px;padding:0 4px} .count div+div{border-left:1px solid rgba(230,200,137,.4)}
 .count b{display:block;font:400 1.95rem/1.15 var(--display);font-variant-numeric:tabular-nums lining-nums;color:var(--gold-light)}
@@ -316,7 +317,7 @@ footer .sig{font:400 2.6rem/1.4 var(--script);margin-top:2.2rem}
 <body>
 <script>document.documentElement.classList.add("closed")</script>
 <noscript><div style="background:#fbf5e6;padding:32px 24px;text-align:center;font-size:1.2rem">
-  Rishabh &amp; Sakshi are getting engaged on Wednesday, 20 January 2027 at 10:30 AM, Hotel Pleasant View, Raebareli, Uttar Pradesh.<br>
+  Rishabh &amp; Sakshi are getting engaged on Wednesday, 20 January 2027. 9:00 AM from our house, Shuklaganj, or 10:30 AM at Hotel Pleasant View, Raebareli, Uttar Pradesh.<br>
   <a href="https://maps.app.goo.gl/RMWeJugCA47FkU5S7">Open the venue in Google Maps</a></div></noscript>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs">
@@ -437,7 +438,7 @@ const T = {
     journeyTitle:"The journey", journeyIntro:"From our house in Shuklaganj (Unnao) to Raebareli, together.",
     scene:"Illustrated route from Shuklaganj beside the Ganga, past mustard fields, to the venue in Raebareli",
     ganga:"Ganga", shuk:"Shuklaganj", rae:"Raebareli",
-    from:"Departure from", dep:"Departure from our house, Shuklaganj", meet:"Meeting point", arr:"Reaching the venue by",
+    fromHome:"from our house, Shuklaganj", ifDirect:"Directly at the venue:", from:"Departure from", dep:"Departure from our house, Shuklaganj", meet:"Meeting point", arr:"Reaching the venue by",
     coord:"Travel coordinator", directTitle:"Coming directly to the venue?",
     venueTitle:"The venue", openMaps:"Open in Google Maps",
     galleryTitle:"Photographs", galleryIntro:"Tap a photo to see it larger.",
@@ -459,7 +460,7 @@ const T = {
     journeyTitle:"सफ़र", journeyIntro:"शुक्लागंज (उन्नाव) में हमारे घर से रायबरेली तक, साथ-साथ।",
     scene:"गंगा किनारे शुक्लागंज से सरसों के खेतों के बीच होते हुए रायबरेली के समारोह स्थल तक का चित्रित मार्ग",
     ganga:"गंगा", shuk:"शुक्लागंज", rae:"रायबरेली",
-    from:"प्रस्थान", dep:"शुक्लागंज, हमारे घर से प्रस्थान", meet:"मिलने का स्थान", arr:"समारोह स्थल पहुँचने का समय",
+    fromHome:"शुक्लागंज, हमारे घर से प्रस्थान", ifDirect:"सीधे समारोह स्थल आने पर:", from:"प्रस्थान", dep:"शुक्लागंज, हमारे घर से प्रस्थान", meet:"मिलने का स्थान", arr:"समारोह स्थल पहुँचने का समय",
     coord:"यात्रा समन्वयक", directTitle:"सीधे समारोह स्थल आ रहे हैं?",
     venueTitle:"समारोह स्थल", openMaps:"Google Maps में खोलें",
     galleryTitle:"तस्वीरें", galleryIntro:"बड़ा देखने के लिए तस्वीर को छुएँ।",
@@ -635,7 +636,9 @@ function render() {
   $("cover").setAttribute("aria-label", t("openLabel"));
   $("coverNames").textContent = $("sig").textContent = `${n.r} ${t("and")} ${n.s}`;
   $("names").innerHTML = `<span>${esc(n.r)}</span> <span class="amp">${esc(t("and"))}</span> <span>${esc(n.s)}</span>`;
-  $("when").innerHTML = `${dateText()}${hasTime ? `, ${clock(C.startTime)}` : ""}<br>${has(C.venue.name) ? F(C.venue.name) + "<br>" : ""}${F(C.venue.address)}`;
+  $("when").innerHTML = C.journey.departureTime
+    ? `${dateText()}, ${clock(C.journey.departureTime)}<br>${t("fromHome")}<span class="direct">${t("ifDirect")}${hasTime ? ` <b>${clock(C.startTime)}</b>` : ""}<br>${has(C.venue.name) ? F(C.venue.name) + ", " : ""}${F(C.venue.address)}</span>`
+    : `${dateText()}${hasTime ? `, ${clock(C.startTime)}` : ""}<br>${has(C.venue.name) ? F(C.venue.name) + "<br>" : ""}${F(C.venue.address)}`;
   $("msg").textContent = fill(t("msg"), n);
   const fam = p => `<div><strong>${F(p.fullName)}</strong><span class="p">${F(p.parents)}</span></div>`;
   $("families").innerHTML = `${fam(C.rishabh)}<svg viewBox="0 0 104 70" style="color:var(--gold)" aria-hidden="true"><use href="#rings"/></svg>${fam(C.sakshi)}`;
